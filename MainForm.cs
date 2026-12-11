@@ -3,6 +3,9 @@ using System.Text.RegularExpressions;
 using DocumentFormat.OpenXml;
 using DocumentFormat.OpenXml.Packaging;
 using DocumentFormat.OpenXml.Wordprocessing;
+using Font = System.Drawing.Font;
+using Control = System.Windows.Forms.Control;
+using Color = System.Drawing.Color;
 
 namespace SoulWriterDesktop;
 
